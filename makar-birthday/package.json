@@ -1,0 +1,11 @@
+{
+  "name": "makar-birthday",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Іменна авіаційна листівка для Макара Королюка",
+  "scripts": {
+    "dev": "node server.cjs",
+    "start": "node server.cjs",
+    "check": "node --check dist/script.js && node --check dist/wishes.js && node --check server.cjs"
+  }
+}

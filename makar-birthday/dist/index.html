@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b141f">
+  <meta name="description" content="Макаре Королюк, з днем народження! Твій особистий політ, святкова авіапошта та бажання на зліт.">
+  <title>Тільки вгору. · Макар Королюк</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/manrope-700.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="cockpit.css">
+  <script src="wishes.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">До привітання</a>
+  <canvas id="confetti" aria-hidden="true"></canvas>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+    <symbol id="plane" viewBox="0 0 40 40"><path d="m20 3 3 13 13 9v3l-13-4-1 9 4 3v2l-6-2-6 2v-2l4-3-1-9-13 4v-3l13-9Z" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></symbol>
+    <symbol id="mail" viewBox="0 0 32 32"><path d="M4 8h24v17H4Zm0 0 12 10L28 8M4 25l9-10m15 10-9-10" fill="none" stroke="currentColor" stroke-width="1.2"/></symbol>
+    <symbol id="candle" viewBox="0 0 32 32"><path d="M12 14h8v15h-8Zm4 0v-4m0-8c-6 6-5 10 0 10s6-4 0-10Z" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="m12 20 8 4m-8 0 8 4" stroke="currentColor" stroke-width="1.2"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14" fill="none" stroke="currentColor" stroke-width="1.3"/></symbol>
+    <symbol id="spark" viewBox="0 0 40 40"><path d="M20 2v36M2 20h36M7 7l26 26M7 33 33 7" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  </defs></svg>
+  <div class="experience">
+    <header class="top-rail">
+      <div class="identity"><svg aria-hidden="true"><use href="#plane"/></svg><div class="identity-name">МАКАР КОРОЛЮК<small>ОСОБИСТИЙ ПОВІТРЯНИЙ ПРОСТІР</small></div></div>
+      <div class="header-center"><i class="ua-flag" aria-hidden="true"></i> З ДНЕМ НАРОДЖЕННЯ</div>
+      <div class="system-status"><i class="status-dot" aria-hidden="true"></i> НАСТРІЙ <strong>СВЯТКОВИЙ</strong></div>
+    </header>
+    <main class="stage" id="main" data-view="flight">
+      <div class="sky" aria-hidden="true"><div class="cloud"></div><div class="cloud cloud-two"></div></div><div class="blueprint" aria-hidden="true"></div>
+      <i class="frame-corner corner-tl" aria-hidden="true"></i><i class="frame-corner corner-tr" aria-hidden="true"></i><i class="frame-corner corner-bl" aria-hidden="true"></i><i class="frame-corner corner-br" aria-hidden="true"></i>
+      <div class="edge-label edge-top-left" aria-hidden="true">UA / ВІДКРИТЕ НЕБО<span id="view-coordinate">ПОЛІТ НОВОГО РОКУ ЖИТТЯ</span></div><div class="edge-label edge-top-right" aria-hidden="true">БОРТ / МК<span>ОБМЕЖЕНЬ ДЛЯ МРІЙ НЕМАЄ</span></div>
+      <section class="panel flight-panel" id="flight-panel" role="tabpanel" aria-labelledby="flight-tab" tabindex="0">
+        <p class="name-tag">СЬОГОДНІ ВЕСЬ ЕФІР - ДЛЯ ТЕБЕ</p>
+        <h1 class="flight-heading"><small>ТІЛЬКИ</small><span>вгору.</span></h1>
+        <div class="target" aria-hidden="true"></div><div class="horizon" aria-hidden="true"></div>
+        <div class="plane-wrap" aria-hidden="true"><div class="contrails"><i></i><i></i></div><div class="plane-parallax"><img class="aircraft" src="assets/mig-29-cutout.png" alt="" width="2170" height="725" fetchpriority="high"></div></div>
+        <div class="plane-spec" aria-hidden="true">МіГ-29<small>ПОВІТРЯНІ СИЛИ УКРАЇНИ</small></div>
+        <div class="radar-instrument" aria-hidden="true"><div class="mini-radar"><span>N</span><i class="radar-center"></i></div><div class="radar-caption"><span>РАДАР МРІЙ</span><span>АКТИВНИЙ</span></div></div>
+        <div class="altimeter" aria-hidden="true"><span>∞</span><span>↑</span><span>↑</span><span>↑</span><b>ВГОРУ</b></div>
+        <p class="flight-caption"><b>Новий рік життя. Твій власний курс.</b><span>ПОПЕРЕДУ - СТІЛЬКИ НЕБА</span></p>
+        <button class="flyby-button" type="button" id="flyby-button">Повторити проліт <svg aria-hidden="true"><use href="#arrow"/></svg></button>
+      </section>
+      <section class="panel mail-panel" id="mail-panel" role="tabpanel" aria-labelledby="mail-tab" tabindex="0" hidden>
+        <div class="mail-copy"><div class="panel-header"><p class="panel-kicker">ВХІДНЕ ПОВІДОМЛЕННЯ / ОСОБИСТО</p><h2>Дещо важливе.<br>Тільки для тебе.</h2><p>Доставлено повітрям.<br>Написано від серця.</p></div><div class="mail-serial" aria-hidden="true"><b>МК / UA</b>СВЯТКОВА АВІАПОШТА<br>ПРІОРИТЕТ: ОСОБЛИВИЙ</div></div>
+        <div class="mail-route" aria-hidden="true"><span class="route-origin">ВІД ЩИРОГО СЕРЦЯ</span><span class="route-destination">МАКАРУ КОРОЛЮКУ</span></div>
+        <div class="mail-delivery">
+        <div class="envelope-scene"><button class="envelope" type="button" data-open-letter aria-label="Відкрити конверт із побажаннями для Макара" aria-haspopup="dialog" aria-controls="letter-dialog"><span class="envelope-back"></span><span class="letter-peek" aria-hidden="true"><svg><use href="#plane"/></svg><i></i><i></i></span><span class="envelope-front"></span><span class="envelope-flap"></span><span class="envelope-stamp" aria-hidden="true">UA</span><span class="envelope-address" aria-hidden="true">МАКАРУ КОРОЛЮКУ<small>ОСОБИСТО В РУКИ</small></span><span class="seal" aria-hidden="true">МК</span></button></div>
+        <div class="mail-action"><button class="scene-button" type="button" data-open-letter aria-haspopup="dialog" aria-controls="letter-dialog">Розпечатати лист <svg aria-hidden="true"><use href="#arrow"/></svg></button></div>
+        </div>
+      </section>
+      <section class="panel wish-panel" id="wish-panel" role="tabpanel" aria-labelledby="wish-tab" tabindex="0" hidden>
+        <div class="panel-header"><p class="panel-kicker">МАЛЕНЬКИЙ РИТУАЛ ПЕРЕД ЗЛЬОТОМ</p><h2>Бажання - на зліт.</h2><p>Заплющ очі. Подумай про своє. Задмухай свічку.</p></div>
+        <div class="ritual-step" aria-hidden="true"><b>01 / ∞</b>ОДНА СВІЧКА.<br>БЕЗЛІЧ МОЖЛИВОСТЕЙ.</div>
+        <div class="cake-stage"><div class="cake-orbit" aria-hidden="true"></div><button class="cake-button" id="cake-button" type="button" aria-label="Задмухати свічку на святковому торті"><svg class="cake-art" viewBox="0 0 500 440" role="img" aria-label="Святковий синьо-жовтий торт з однією запаленою свічкою"><defs><linearGradient id="cake-blue" x2="1"><stop stop-color="#326f8d"/><stop offset=".48" stop-color="#5094b1"/><stop offset="1" stop-color="#245f7d"/></linearGradient><linearGradient id="cake-gold" x2="1"><stop stop-color="#cf9f45"/><stop offset=".5" stop-color="#f4d985"/><stop offset="1" stop-color="#d0a34f"/></linearGradient><linearGradient id="candle-gradient"><stop stop-color="#e3ac41"/><stop offset=".5" stop-color="#ffe6a2"/><stop offset="1" stop-color="#ca9035"/></linearGradient><radialGradient id="flame-halo"><stop stop-color="#ffce6b" stop-opacity=".35"/><stop offset="1" stop-color="#ffce6b" stop-opacity="0"/></radialGradient></defs>
+          <ellipse cx="250" cy="392" rx="190" ry="22" fill="#071a23" opacity=".5"/><ellipse cx="250" cy="373" rx="185" ry="35" fill="#b5c3bd"/><ellipse cx="250" cy="367" rx="185" ry="30" fill="#e3e7dc"/><ellipse cx="250" cy="366" rx="158" ry="22" fill="#b0bfb9"/>
+          <path d="M103 237v107c0 51 294 51 294 0V237Z" fill="url(#cake-blue)"/><path d="M103 280c65 35 229 35 294 0v35c-65 37-229 37-294 0Z" fill="url(#cake-gold)"/><ellipse cx="250" cy="237" rx="147" ry="40" fill="#f3e8cc"/><path d="M103 236c15 26 69 40 147 40s132-14 147-40v24c0 15-20 15-22 0-2-10-20-5-20 8v13c0 18-22 18-22-1v-5c0-14-26-9-26 2v25c0 17-23 16-23-2v-18c0-12-25-9-25 3v7c0 17-22 16-22 0v-8c0-13-24-12-24-1v15c0 18-22 16-22-1v-23c0-11-25-15-25-3v8c0 19-23 18-23 0v-22c0-9-20-20-20-9v5c0 13-20 8-20-6Z" fill="#f3e8cc"/>
+          <ellipse cx="250" cy="234" rx="129" ry="29" fill="#fff3d8"/><g fill="#d5ac58"><circle cx="155" cy="232" r="3"/><circle cx="307" cy="248" r="3"/><circle cx="342" cy="228" r="2"/><circle cx="205" cy="250" r="2"/><circle cx="204" cy="215" r="2"/><path d="m292 217 4-5 4 5-4 5Zm-122 19 4-5 4 5-4 5Z"/></g><g fill="#467c94"><path d="m188 238 6-2 1 3-6 2Zm128-9 6-2 1 3-6 2Zm-75-13 6-2 1 3-6 2Z"/></g>
+          <rect x="241" y="143" width="18" height="89" rx="4" fill="url(#candle-gradient)"/><path d="m242 160 16 10m-16 8 16 10m-16 8 16 10m-16 8 16 10" stroke="#f4f0d5" stroke-width="5"/><path d="M250 143v-11" stroke="#3c3330" stroke-width="3"/>
+          <g class="candle-flame"><circle cx="250" cy="112" r="65" fill="url(#flame-halo)"/><path class="flame-outer" d="M250 80c-3 14-17 27-15 41 2 17 28 20 30 1 2-14-11-25-15-42Z" fill="#ffbc4f"/><path d="M250 103c-1 8-8 13-8 20 0 10 15 10 16 0 0-7-5-12-8-20Z" fill="#fff1b2"/></g><g class="candle-smoke" fill="none" stroke="#6d8ca5" stroke-width="3" stroke-linecap="round"><path d="M250 130c-19-20 18-23 0-43s7-27 4-38"/></g>
+          </svg></button></div>
+        <div class="wish-indicator" aria-hidden="true"><i></i>СТАТУС БАЖАННЯ<b id="wish-indicator-text">ГОТОВЕ ДО ЗЛЬОТУ</b>ЛИШЕ ТИ ЗНАЄШ, ЯКЕ ВОНО.</div>
+        <div class="wish-actions"><button class="scene-button" id="blow-button" type="button">Задмухати свічку <svg aria-hidden="true"><use href="#spark"/></svg></button><button class="scene-button" id="relight-button" type="button" hidden>Запалити ще раз <span aria-hidden="true">↺</span></button><p class="wish-status" id="wish-status" role="status" aria-live="polite">Твоє бажання знаєш лише ти.</p></div>
+      </section>
+      <span class="edge-label edge-bottom" aria-hidden="true">НЕБО ВІДКРИТЕ. МАРШРУТ ОБИРАЄШ ТИ.</span>
+    </main>
+    <div class="control-deck"><div class="deck-label">ТВІЙ ОСОБИСТИЙ<strong>ПУЛЬТ СВЯТА</strong></div><div class="view-tabs" role="tablist" aria-label="Режими привітання"><button class="view-tab" type="button" role="tab" id="flight-tab" aria-controls="flight-panel" aria-selected="true" tabindex="0" data-view="flight"><svg aria-hidden="true"><use href="#plane"/></svg><span>Політ<small>НЕБО БЕЗ ОБМЕЖЕНЬ</small></span></button><button class="view-tab" type="button" role="tab" id="mail-tab" aria-controls="mail-panel" aria-selected="false" tabindex="-1" data-view="mail"><svg aria-hidden="true"><use href="#mail"/></svg><span>Авіапошта<small>ДЕЩО ОСОБИСТЕ</small></span></button><button class="view-tab" type="button" role="tab" id="wish-tab" aria-controls="wish-panel" aria-selected="false" tabindex="-1" data-view="wish"><svg aria-hidden="true"><use href="#candle"/></svg><span>Бажання<small>ЧАС МАЛЕНЬКОГО ДИВА</small></span></button></div><div class="party-control"><span>НАТИСНИ,<b>ЩОБ СВЯТКУВАТИ</b></span><button class="party-button" type="button" data-confetti aria-label="Запустити святкове конфеті"><svg aria-hidden="true"><use href="#spark"/></svg></button></div></div>
+    <footer class="bottom-rail"><span>ДЛЯ МАКАРА КОРОЛЮКА / <span class="creator-credit">від kristoferUA</span></span><span>З ДНЕМ НАРОДЖЕННЯ / ТІЛЬКИ ВГОРУ</span><a href="https://commons.wikimedia.org/wiki/File:181009-Z-VM449-513_(cropped).jpg" target="_blank" rel="noopener noreferrer">ФОТО МіГ-29 ↗</a></footer>
+  </div>
+  <dialog id="letter-dialog" aria-labelledby="dialog-heading"><div class="dialog-paper"><button type="button" class="dialog-close" aria-label="Закрити лист">×</button><div class="dialog-top"><svg aria-hidden="true"><use href="#plane"/></svg><span>ОСОБИСТЕ ПОВІДОМЛЕННЯ / МК</span></div><h2 id="dialog-heading">Макаре!</h2><div id="letter-content"></div><p id="letter-signature"></p><div class="dialog-bottom"><span>ДОСТАВЛЕНО З ТЕПЛОМ</span><span>UA / AIRMAIL</span></div></div></dialog>
+  <div class="party-toast" id="party-toast" role="status" aria-live="polite"></div>
+  <noscript><p style="padding:20px;color:#d7e6f5;text-align:center">Увімкни JavaScript, щоб відкрити авіапошту й загадати бажання.</p></noscript>
+</body>
+</html>
+

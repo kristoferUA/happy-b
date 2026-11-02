@@ -1,0 +1,10 @@
+{
+  "tool": "Built-in ImageGen",
+  "mode": "background-extraction",
+  "source": "https://commons.wikimedia.org/wiki/File:181009-Z-VM449-513_(cropped).jpg",
+  "author": "Tech. Sgt. Charles Vaughn / U.S. Air National Guard",
+  "license": "Public domain (U.S. federal government work), as documented on Wikimedia Commons",
+  "original": "dist/assets/mig-29-original.jpg",
+  "cutout": "dist/assets/mig-29-cutout.png",
+  "prompt": "Use case: background-extraction. Edit target: the referenced photograph of the Ukrainian MiG-29. Remove only all background sky, ground and runway, producing an accurate clean cutout of the entire real aircraft on a genuinely transparent background. Preserve the aircraft exactly: same right-facing orientation, digital camouflage, Ukrainian trident and roundels, number 05, landing gear, proportions, cockpit and fine silhouette details. Do not generate another airplane, do not add anything, do not add shadows or text. Keep entire airplane in frame, tightly framed with a modest transparent margin. Output transparent PNG for a website hero."
+}
