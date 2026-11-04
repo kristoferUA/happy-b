@@ -1,0 +1,11 @@
+{
+  "name": "maksym-birthday",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Особиста святкова сторінка для Максима Василишина",
+  "scripts": {
+    "dev": "node server.cjs",
+    "start": "node server.cjs",
+    "check": "node --check server.cjs && node --check dist/script.js && node --check dist/wishes.js"
+  }
+}

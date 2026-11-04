@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#161b14">
+  <meta name="description" content="Максиме Василишин, з днем народження! Трохи магії, особистий лист і одне велике бажання.">
+  <title>Максиме, це твій день. ✳</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/oswald-600.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="assets/manrope-400.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="wishes.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">До привітання</a>
+  <div class="reading-progress" aria-hidden="true"></div>
+  <canvas id="confetti" aria-hidden="true"></canvas>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+    <symbol id="asterisk" viewBox="0 0 48 48"><path d="M24 2v44M2 24h44M8.5 8.5l31 31m-31 0 31-31" stroke="currentColor" stroke-width="5"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  </defs></svg>
+  <header class="topbar wrap">
+    <a class="brand" href="#home" aria-label="На початок"><span class="eye-mark" aria-hidden="true"><i></i></span> МАКСИМ ВАСИЛИШИН</a>
+    <nav aria-label="Головна навігація"><a href="#letter">Особисте</a><a href="#wish">Бажання</a></nav>
+    <button class="confetti-control" type="button" data-confetti>Додати конфеті <svg aria-hidden="true"><use href="#asterisk"/></svg></button>
+  </header>
+  <main id="main">
+    <section class="hero wrap" id="home" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow entrance"><span class="live-dot" aria-hidden="true"></span> З ДНЕМ НАРОДЖЕННЯ</p>
+        <h1 id="hero-title" class="entrance delay-1">МАКСИМЕ,<br>ЦЕ ТВІЙ<br><span>ДЕНЬ.</span><svg class="title-star" aria-hidden="true"><use href="#asterisk"/></svg></h1>
+        <p class="hero-description entrance delay-2">Трохи магії. Трохи хаосу.<br>Багато класних моментів попереду.</p>
+        <a class="round-link entrance delay-3" href="#letter"><span class="round-arrow"><svg aria-hidden="true"><use href="#down"/></svg></span><span>Для тебе є дещо особливе</span></a>
+      </div>
+      <div class="mike-scene entrance delay-2">
+        <div class="scene-grid" aria-hidden="true"></div>
+        <div class="orbit orbit-one" aria-hidden="true"></div><div class="orbit orbit-two" aria-hidden="true"></div>
+        <div class="scene-disc" aria-hidden="true"></div>
+        <div class="scene-caption" aria-hidden="true"><span>СЬОГОДНІ У ЦЕНТРІ УВАГИ</span><b>ТИ.</b></div>
+        <div class="mike-shadow" aria-hidden="true"></div>
+        <div class="mike-parallax"><img class="mike" src="assets/mike-original.png" alt="Майк Вазовський упевнено усміхається, тримаючи руки на боках" width="609" height="621" fetchpriority="high"></div>
+        <span class="mike-note">Навіть Майк<br>не зводить ока.<svg aria-hidden="true" viewBox="0 0 86 55"><path d="M3 5c24 0 9 38 61 31m-12-9 15 10-13 11" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></span>
+        <span class="scene-index" aria-hidden="true">MV / BIRTHDAY EDITION</span>
+        <button class="scene-spark" type="button" data-confetti aria-label="Запустити конфеті"><svg aria-hidden="true"><use href="#asterisk"/></svg></button>
+      </div>
+      <div class="hero-bottom"><span>ОСОБЛИВИЙ ДЕНЬ. ОСОБЛИВА ЛЮДИНА.</span><a href="#letter">ГОРТАЙ ДАЛІ <svg aria-hidden="true"><use href="#down"/></svg></a></div>
+    </section>
+    <div class="ticker" aria-hidden="true"><div class="ticker-track"><span>МОНСТРУОЗНО КРУТОГО РОКУ <b>✳</b> МАКСИМЕ, З ТВОЇМ ДНЕМ <b>✳</b> </span><span>МОНСТРУОЗНО КРУТОГО РОКУ <b>✳</b> МАКСИМЕ, З ТВОЇМ ДНЕМ <b>✳</b> </span></div></div>
+    <section class="letter-section" id="letter" aria-labelledby="letter-heading">
+      <div class="wrap">
+        <div class="section-rail reveal"><span>01 / ТЕ, ЩО ХОЧЕТЬСЯ СКАЗАТИ</span><span>ДОСТАВЛЕНО З ТЕПЛОМ ↘</span></div>
+        <div class="letter-grid">
+          <div class="letter-copy reveal"><p class="eyebrow">БЕЗ ЗАЙВИХ ФОРМАЛЬНОСТЕЙ</p><h2 id="letter-heading">ДЕЩО<br>ОСОБИСТЕ<span class="period">.</span></h2><p class="section-description">Є слова, для яких повідомлення в чаті<br class="desktop-break"> замало. Тому ось тобі цілий конверт.</p><button class="underlined-button" type="button" data-open-letter aria-haspopup="dialog" aria-controls="letter-dialog">Розпечатати лист <svg aria-hidden="true"><use href="#arrow"/></svg></button></div>
+          <div class="envelope-area reveal">
+            <span class="mail-note" aria-hidden="true">Не спам. Обіцяю.</span>
+            <div class="envelope-scene"><button class="envelope" type="button" data-open-letter aria-haspopup="dialog" aria-controls="letter-dialog" aria-label="Відкрити конверт із побажаннями для Максима"><span class="envelope-back"></span><span class="paper-peek" aria-hidden="true"><b>МАКСИМЕ,</b><i></i><i></i><i></i></span><span class="envelope-front"></span><span class="envelope-flap"></span><span class="envelope-details" aria-hidden="true"><span>КОМУ:<b>МАКСИМУ<br>ВАСИЛИШИНУ</b></span><span class="postage"><svg><use href="#asterisk"/></svg><small>ОСОБИСТО</small></span></span><span class="seal" aria-hidden="true">МВ</span></button></div>
+            <span class="envelope-caption">ОДИН КОНВЕРТ. БАГАТО ТЕПЛА.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="wish-section wrap" id="wish" aria-labelledby="wish-heading">
+      <div class="section-rail reveal"><span>02 / МАЛЕНЬКИЙ РИТУАЛ</span><span>ВЕЛИКІ МРІЇ ПОЧИНАЮТЬСЯ ТИХО</span></div>
+      <div class="wish-grid">
+        <div class="cake-scene reveal">
+          <div class="cake-ring" aria-hidden="true"></div><span class="cake-note" aria-hidden="true">Місце для<br>твого «хочу».</span>
+          <button class="cake-button" id="cake-button" type="button" aria-label="Задмухати свічку на торті">
+            <svg class="cake-art" viewBox="0 0 520 480" role="img" aria-label="Фісташковий святковий торт на срібній підставці з однією свічкою"><defs>
+              <linearGradient id="icing" x2="1"><stop stop-color="#70814b"/><stop offset=".38" stop-color="#adbc7b"/><stop offset=".7" stop-color="#99ad65"/><stop offset="1" stop-color="#596c3b"/></linearGradient>
+              <linearGradient id="cream" x2="1"><stop stop-color="#bac69a"/><stop offset=".45" stop-color="#e7eacc"/><stop offset="1" stop-color="#b0bf8a"/></linearGradient>
+              <linearGradient id="silver" x2="1"><stop stop-color="#596253"/><stop offset=".3" stop-color="#cad1bd"/><stop offset=".5" stop-color="#edf1de"/><stop offset=".7" stop-color="#a9b09d"/><stop offset="1" stop-color="#596253"/></linearGradient>
+              <radialGradient id="glow"><stop stop-color="#ffd77b" stop-opacity=".4"/><stop offset="1" stop-color="#ffd77b" stop-opacity="0"/></radialGradient>
+            </defs>
+              <ellipse cx="260" cy="427" rx="177" ry="20" fill="#0b1009" opacity=".6"/>
+              <path d="M236 369h48l-8 43c8 4 29 7 36 13H208c7-6 28-9 36-13Z" fill="url(#silver)"/><ellipse cx="260" cy="366" rx="191" ry="37" fill="#6f7865"/><ellipse cx="260" cy="359" rx="191" ry="35" fill="url(#silver)"/><ellipse cx="260" cy="354" rx="169" ry="26" fill="#bac3a9"/>
+              <path d="M108 231v102c0 54 304 54 304 0V231Z" fill="url(#icing)"/>
+              <path d="M110 290c70 36 229 36 300 0" fill="none" stroke="#d4dcaf" stroke-width="3" opacity=".35"/>
+              <path d="M108 231v29c0 13 16 16 19 3v-8c0-13 18-7 18 7v23c0 17 21 17 21 0v-15c0-12 20-9 20 4v27c0 17 21 17 21 0v-15c0-15 21-13 21 1v7c0 15 21 16 21 0v-5c0-14 22-13 22 1v23c0 17 22 18 22 0v-29c0-13 21-17 21-3v7c0 15 20 14 20-2v-21c0-13 21-16 21-3v4c0 13 20 12 20-2v-23Z" fill="url(#cream)"/>
+              <ellipse cx="260" cy="231" rx="152" ry="40" fill="url(#cream)"/><ellipse cx="260" cy="228" rx="134" ry="29" fill="#d9dfb8"/>
+              <g fill="#71834c"><ellipse cx="154" cy="226" rx="4" ry="2" transform="rotate(20 154 226)"/><ellipse cx="197" cy="245" rx="5" ry="2" transform="rotate(-30 197 245)"/><ellipse cx="320" cy="242" rx="4" ry="2"/><ellipse cx="360" cy="222" rx="5" ry="2"/><ellipse cx="215" cy="213" rx="3" ry="2"/><ellipse cx="292" cy="213" rx="4" ry="2"/></g>
+              <g fill="#d8ec95"><path d="m173 317 5-8 4 9-5 6Zm185 7 5-8 4 9-5 6Zm-69 18 4-6 3 7-4 4Z"/></g>
+              <rect x="250" y="130" width="20" height="100" rx="4" fill="#f0ecda"/><path d="m251 145 18 12m-18 6 18 12m-18 6 18 12m-18 6 18 12m-18 6 18 12" stroke="#8fa85c" stroke-width="6"/><path d="M260 130v-12" stroke="#272b1d" stroke-width="3"/>
+              <g class="candle-flame"><circle cx="260" cy="98" r="72" fill="url(#glow)"/><path class="flame" d="M260 65c-3 19-17 30-15 44 3 19 28 17 29-1 1-14-9-28-14-43Z" fill="#ffc66d"/><path d="M260 92c-1 9-7 15-7 20 0 10 14 10 14 0 0-6-5-11-7-20Z" fill="#fff2bf"/></g>
+              <g class="candle-smoke" fill="none" stroke="#a3af93" stroke-width="2" stroke-linecap="round"><path d="M260 119c-16-17 16-25 0-41s12-26 4-44"/></g>
+            </svg>
+          </button>
+          <span class="cake-caption">ОДНА СВІЧКА / БЕЗЛІЧ МОЖЛИВОСТЕЙ</span>
+        </div>
+        <div class="wish-copy reveal"><p class="eyebrow"><span class="tiny-spark" aria-hidden="true">✳</span> ТЕПЕР НА МИТЬ ЗУПИНИСЬ</p><h2 id="wish-heading">ЗАГАДАЙ.<br>ЗАДМУХАЙ.<br><span>ЗДІЙСНЮЙ.</span></h2><p class="section-description" id="wish-status" role="status" aria-live="polite">Подумай про те саме бажання.<br>І нехай усе складеться.</p><button class="lime-button" id="blow-button" type="button">Задмухати свічку <svg aria-hidden="true"><use href="#asterisk"/></svg></button><button class="lime-button" id="relight-button" type="button" hidden>Запалити ще раз <span aria-hidden="true">↺</span></button><p class="wish-footnote">Бажання залишиться між тобою та Всесвітом.</p></div>
+      </div>
+    </section>
+    <section class="closing wrap reveal" aria-label="Завершальне привітання"><span class="eyebrow">НЕХАЙ ПОПЕРЕДУ БУДЕ ВСЕ НАЙКРАЩЕ</span><p>ЖИВИ <span>НА ПОВНУ.</span><svg aria-hidden="true"><use href="#asterisk"/></svg></p><div class="closing-bottom"><span>З твоїм днем, Максиме.</span><button class="underlined-button" type="button" data-confetti>І ще трохи свята <svg aria-hidden="true"><use href="#arrow"/></svg></button></div></section>
+  </main>
+  <footer class="footer wrap"><span>МАКСИМУ ВАСИЛИШИНУ <span class="footer-divider">/</span> від kristoferUA</span><a href="https://www.pngaaa.com/detail/980319" target="_blank" rel="noopener noreferrer">МАЙК: ДЖЕРЕЛО ↗</a><a href="#home">НАГОРУ ↑</a></footer>
+  <dialog id="letter-dialog" aria-labelledby="dialog-title"><article class="dialog-paper"><div class="dialog-top"><span>ДЛЯ МАКСИМА / ОСОБИСТО</span><button id="close-letter" class="close-letter" type="button" aria-label="Закрити лист">×</button></div><svg class="letter-asterisk" aria-hidden="true"><use href="#asterisk"/></svg><h2 id="dialog-title">Максиме, з твоїм днем!</h2><div id="personal-message"></div><div class="blank-letter" id="blank-letter" aria-label="Місце для особистих побажань"><span></span><span></span><span></span><span></span><span></span></div><p id="personal-signature"></p><div class="dialog-bottom"><span>НАПИСАНО ВІД СЕРЦЯ</span><span>МВ ✳</span></div></article></dialog>
+  <div class="toast" role="status" aria-live="polite"></div>
+  <noscript><p class="no-script">Для відкриття конверта, свічки та конфеті увімкни JavaScript. З днем народження, Максиме!</p></noscript>
+</body>
+</html>
+

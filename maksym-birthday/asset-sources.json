@@ -1,0 +1,23 @@
+{
+  "mike": {
+    "file": "dist/assets/mike-original.png",
+    "source_page": "https://www.pngaaa.com/detail/980319",
+    "download_url": "https://www.pngaaa.com/api-download/980319",
+    "dimensions": [609, 621],
+    "source_label": "Non-commercial Use",
+    "character_rights": "Disney / Pixar",
+    "processing": "Original PNG downloaded with existing transparent alpha. No generated or edited image is used.",
+    "imagegen_attempt": {
+      "mode": "built-in image_gen",
+      "status": "failed; no output used",
+      "target": "Preview thumbnail with baked checkerboard, replaced by original transparent download",
+      "prompt": "Use case: background-extraction. Edit target: supplied Mike Wazowski full body render with hands on hips. Remove ONLY the white and grey checkerboard background (it is baked into the source) and output actual transparent alpha. Preserve exactly the entire character, same face, single eye, smile, pose, horns, fingers, feet, green skin texture, proportions and lighting. Clean precise edges, no grey or white fringing, no shadow, no extra elements. Full body centered with small transparent margin, no cropping. This is a clean transparent cutout for a website."
+    }
+  },
+  "fonts": {
+    "families": ["Manrope", "Oswald"],
+    "source": "Existing local assets from ../makar-birthday/dist/assets",
+    "license": "SIL Open Font License; copied license files included"
+  },
+  "other_graphics": "Original project-local SVG and CSS"
+}
