@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="uk" id="top">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fbf8ef">
+  <meta name="description" content="Іменна листівка з днем народження для Анни Діденко.">
+  <title>Анно, з днем народження!</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="wishes.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="topbar page-width">
+    <a class="brand" href="#top">
+      <span class="brand-icon" aria-hidden="true">✿</span>
+      <span>Листівка для Анни</span>
+    </a>
+    <nav aria-label="Розділи листівки">
+      <a href="#letter">Лист</a>
+      <a href="#cake">Торт</a>
+    </nav>
+    <button class="confetti-button" id="confetti-button" type="button">
+      <span aria-hidden="true">✷</span> Конфеті
+    </button>
+  </header>
+
+  <main class="page-width">
+    <section class="hero" aria-labelledby="greeting">
+      <div class="hero-copy">
+        <p class="recipient"><span aria-hidden="true"></span> Для Анни Діденко</p>
+        <h1 id="greeting"><span>Анно,</span> <span>з днем</span> <em>народження!</em></h1>
+        <p class="hero-message">Бажаю тобі більше приводів усміхатися, часу на те, що любиш, і поменше дедлайнів, які з’являються нізвідки.</p>
+        <a class="button button-primary" href="#letter">До побажань <span aria-hidden="true">↓</span></a>
+      </div>
+
+      <figure class="bouquet">
+        <div class="bouquet-print">
+          <img src="assets/birthday-bouquet.jpg" alt="Сонячний букет жовтих, бузкових і помаранчевих квітів у лавандовій вазі" width="1122" height="1402" fetchpriority="high">
+        </div>
+        <span class="bouquet-orbit" aria-hidden="true"></span>
+        <span class="bouquet-flower" aria-hidden="true">✿</span>
+        <span class="bouquet-star" aria-hidden="true">✧</span>
+      </figure>
+    </section>
+
+    <section class="celebration" aria-label="Лист і святковий торт">
+      <article class="card letter-card" id="letter">
+        <div class="card-copy">
+          <h2>Лист із<br>побажаннями</h2>
+          <button class="button button-outline" type="button" data-open-letter aria-haspopup="dialog">Відкрити конверт <span aria-hidden="true">↗</span></button>
+        </div>
+        <div class="card-art letter-art">
+          <span class="art-spark spark-one" aria-hidden="true">✦</span>
+          <span class="art-spark spark-two" aria-hidden="true">✧</span>
+          <button class="art-button envelope-button" type="button" data-open-letter aria-label="Відкрити конверт" aria-haspopup="dialog">
+            <span class="envelope" aria-hidden="true">
+              <span class="envelope-back"></span>
+              <span class="envelope-paper"></span>
+              <span class="envelope-front"></span>
+              <span class="envelope-flap"></span>
+              <span class="envelope-seal">✿</span>
+            </span>
+          </button>
+        </div>
+      </article>
+
+      <article class="card cake-card" id="cake">
+        <div class="card-copy">
+          <h2>Загадай<br>бажання</h2>
+          <button class="button button-outline" id="candle-button" type="button"><span id="candle-label">Задмухати свічку</span><span aria-hidden="true">↗</span></button>
+          <p class="cake-note" id="cake-note" role="status"></p>
+        </div>
+        <div class="card-art cake-art">
+          <span class="art-spark spark-one" aria-hidden="true">✧</span>
+          <span class="art-spark spark-two" aria-hidden="true">✦</span>
+          <button class="art-button cake-button" id="cake-art-button" type="button" aria-label="Задмухати свічку">
+            <span class="cake" aria-hidden="true">
+              <span class="plate"></span>
+              <span class="cake-body"></span>
+              <span class="cake-icing"></span>
+              <span class="cake-top"></span>
+              <span class="cake-flower cake-flower-left">✿</span>
+              <span class="cake-flower cake-flower-right">✿</span>
+              <span class="candle"></span>
+              <span class="flame"></span>
+              <span class="smoke"></span>
+            </span>
+          </button>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="footer page-width">
+    <span><span class="flower-mark" aria-hidden="true">✿</span> Від kristoferUA</span>
+    <a href="#top">Нагору <span aria-hidden="true">↑</span></a>
+  </footer>
+
+  <dialog class="letter-dialog" id="letter-dialog" aria-labelledby="letter-title">
+    <div class="letter-sheet">
+      <form method="dialog">
+        <button type="submit" class="close-button" aria-label="Закрити лист" autofocus>×</button>
+      </form>
+      <span class="letter-flower" aria-hidden="true">✿</span>
+      <h2 id="letter-title">Анно, з днем народження!</h2>
+      <div class="letter-body" id="letter-body"></div>
+    </div>
+  </dialog>
+
+  <canvas class="confetti-layer" id="confetti" aria-hidden="true"></canvas>
+</body>
+</html>
