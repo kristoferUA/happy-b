@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Максим Дерев'янко | З днем народження, Максиме!</title>
+  <meta name="description" content="Максиме, з днем народження!">
+  <link rel="icon" href="assets/heart.svg">
+  <link rel="preload" as="image" href="assets/lake.png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="wishes.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main>
+    <div class="landscape" aria-hidden="true">
+      <div id="lights"></div>
+      <i class="meteor"></i><i class="meteor"></i>
+    </div>
+    <header>
+      <div class="lives" aria-hidden="true">
+        <img src="assets/heart.svg" alt=""><img src="assets/heart.svg" alt=""><img src="assets/heart.svg" alt="">
+      </div>
+      <button id="sound" aria-label="Звук" aria-pressed="false" title="Увімкнути звук">
+        <svg viewBox="0 0 22 20" fill="currentColor" aria-hidden="true">
+          <path d="M1 7H5V5H7V3H9V1H11V19H9V17H7V15H5V13H1Z"/>
+          <path class="muted" d="M14 6h2v2h3V6h2v3h-2v2h2v3h-2v-2h-3v2h-2v-3h2V9h-2Z"/>
+          <path class="playing" d="M13 6h2v2h2v4h-2v2h-2v-2h2V8h-2ZM16 2h2v2h2v3h2v6h-2v3h-2v2h-2v-2h2v-3h2V7h-2V4h-2Z"/>
+        </svg>
+      </button>
+    </header>
+    <section class="card" aria-label="Для Максима Дерев'янка">
+      <h1>
+        <img class="greeting" src="assets/greeting.svg" alt="З днем народження,">
+        <img class="name" src="assets/name.svg" alt="Максиме!">
+        <i class="spark"></i><i class="spark"></i>
+      </h1>
+      <button id="cake" aria-label="Задмухати свічку на торті">
+        <img src="assets/cake.svg" alt="">
+        <span class="glow"></span>
+        <svg class="flame" viewBox="0 0 11 15" shape-rendering="crispEdges" aria-hidden="true">
+          <path fill="#ff6328" d="M5 0h2v3h1v2h1v2h1v2h1v3h-1v1H9v1H7v1H4v-1H2v-1H1v-1H0V8h1V6h2V4h1V2h1z"/>
+          <path fill="#ffbc17" d="M5 2h1v2h1v2h1v2h1v4H8v1H7v1H4v-1H3v-1H2V8h1V7h1V5h1z"/>
+          <path fill="#ffffac" d="M5 6h1v2h1v2h1v2H7v1H4v-1H3V9h1V8h1z"/>
+          <path fill="white" d="M5 9h1v1h1v3H4v-3h1z"/>
+        </svg>
+        <span class="smoke"></span>
+        <i class="spark"></i><i class="spark"></i><i class="spark"></i><i class="spark"></i>
+      </button>
+      <div class="controls">
+        <button id="open" class="pixel gold" aria-haspopup="dialog">
+          <svg viewBox="0 0 22 16" aria-hidden="true">
+            <path fill="#411e39" d="M0 0H22V16H0Z"/>
+            <path fill="#fff3ca" d="M1.5 1.5h19v13h-19Z"/>
+            <path fill="#f5b479" d="M2 12h2v-2h2V8h2v2H6v2H4v2H2zm18 0h-2v-2h-2V8h-2v2h2v2h2v2h2z"/>
+            <path fill="#8f4a47" d="M1 2h2v2h3v2h3v2h4V6h3V4h3V2h2v2h-2v2h-3v2h-3v2H9V8H6V6H3V4H1Z"/>
+            <path fill="#df3344" d="M8 7h1V6h2v1h1V6h2v1h1v3h-2v1h-1v1h-1v-1h-1v-1H8Z"/>
+          </svg>
+          Відкрити лист
+        </button>
+        <button id="blow" class="pixel purple">
+          <svg viewBox="0 0 24 22" fill="#fff8dc" aria-hidden="true">
+            <path d="M0 6h9V4h2V2h4v2h2v4h-2v1H0Zm0 5h19V9h2V7h-2V5h3v2h2v4h-2v2H0zm4 4h11v2h2v3h-2v2h-4v-2H9v-2h3v2h2v-3H4Z"/>
+          </svg>
+          <span>Задмухати свічку</span>
+        </button>
+      </div>
+    </section>
+    <footer>Від kristoferUA</footer>
+    <div id="notice" role="status"></div>
+  </main>
+  <dialog aria-labelledby="greeting">
+    <button id="close" aria-label="Закрити лист" autofocus>×</button>
+    <div class="envelope" aria-hidden="true">
+      <div class="flap"></div>
+      <div class="sheet"><img src="assets/heart.svg" alt=""></div>
+      <div class="pocket"></div>
+      <img class="seal" src="assets/heart.svg" alt="">
+    </div>
+    <article>
+      <div class="to">Максиму Дерев'янку</div>
+      <h2 id="greeting"></h2>
+      <div id="paragraphs"></div>
+      <p id="signature"></p>
+    </article>
+  </dialog>
+  <canvas id="confetti" aria-hidden="true"></canvas>
+</body>
+</html>
