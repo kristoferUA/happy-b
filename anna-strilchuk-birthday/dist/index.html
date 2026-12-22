@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf6e9">
+  <meta name="description" content="Святкова листівка для Анни Стрільчук.">
+  <title>Анно, з днем народження!</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="wishes.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+    <symbol id="star" viewBox="0 0 40 48">
+      <path fill="currentColor" stroke="none" d="M20 0C22 18 24 21 40 24C24 26 22 30 20 48C18 30 16 26 0 24C16 21 18 18 20 0"/>
+    </symbol>
+    <symbol id="mail" viewBox="0 0 24 24">
+      <rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 8 6a1.7 1.7 0 0 0 2 0l8-6M3 18l6-6m12 6-6-6"/>
+    </symbol>
+    <symbol id="cake" viewBox="0 0 24 24">
+      <path d="M2 21h20M4 21v-9q0-2 2-2h12q2 0 2 2v9M4 14q2 4 4 1t4 0 4 0 4-1M12 10V7m0 0q-3-1 0-6 3 5 0 6Z"/>
+    </symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+    <symbol id="sprig" viewBox="0 0 62 24">
+      <path d="M2 8q22 11 58 4" stroke="currentColor" fill="none" stroke-width="1.2"/>
+      <path fill="currentColor" d="M16 13Q6 13 0 3q14 3 16 10Zm13 1Q16 11 15 1q11 3 14 13Zm15 0Q34 12 30 4q10 1 14 10Zm-19 0Q9 12 5 20q13 1 20-6Zm16 0Q30 14 22 23q14-1 19-9Z"/>
+    </symbol>
+  </svg>
+  <main class="postcard">
+    <div class="ornaments" aria-hidden="true">
+      <div class="branch left"><img src="assets/roses.png" alt="" fetchpriority="high"></div>
+      <div class="branch right"><img src="assets/roses.png" alt=""></div>
+      <div id="sprinkles"></div>
+    </div>
+
+    <section class="greeting" aria-labelledby="title">
+      <p class="dedication"><i></i>Для Анни Стрільчук<i></i></p>
+      <h1 id="title">З днем<br>народження,<img class="name" src="assets/anna.svg" alt="Анно!"></h1>
+      <div class="actions">
+        <button class="primary" data-letter aria-haspopup="dialog">
+          <svg class="icon" aria-hidden="true"><use href="#mail"/></svg>Відкрити лист
+        </button>
+        <button id="wish" aria-haspopup="dialog">
+          <svg class="icon" aria-hidden="true"><use href="#cake"/></svg>Загадати бажання
+        </button>
+      </div>
+    </section>
+
+    <button class="post" data-letter aria-label="Розпечатати конверт із побажаннями" aria-haspopup="dialog">
+      <span class="envelope" aria-hidden="true">
+        <span class="sheet"><svg><use href="#sprig"/></svg>Анно!</span>
+        <span class="pocket"></span>
+        <span class="lid"></span>
+        <span class="seal"><svg viewBox="0 0 64 64"><path d="M20 48Q37 34 44 13M27 41q-3-12 9-22 0 14-9 22Zm6-8q15-12 19-6-7 9-19 6ZM23 45q-10-6-5-17 7 7 5 17Zm1-1q14-10 21-2-11 6-21 2Z"/></svg></span>
+      </span>
+    </button>
+
+    <section class="sport" aria-label="Святкова спортивна стрільба">
+      <button class="target" aria-label="Мішень. Спробуй влучити в десятку. Три постріли">
+        <svg viewBox="-110 -110 220 220" id="rings" aria-hidden="true"></svg>
+      </button>
+      <div class="hint">
+        <svg viewBox="0 0 70 67" aria-hidden="true"><path d="M6 63C-1 37 31 28 31 43 30 58 2 36 53 6M35 8l20-4-4 18"/></svg>
+        <span id="result" role="status">Влуч у десятку!</span>
+      </div>
+      <button id="again" hidden>Ще раз</button>
+    </section>
+    <footer><svg aria-hidden="true"><use href="#sprig"/></svg>Від kristoferUA<svg aria-hidden="true"><use href="#sprig"/></svg></footer>
+  </main>
+
+  <dialog id="mailbox" aria-labelledby="heading">
+    <button class="close" aria-label="Закрити лист" autofocus><svg class="icon"><use href="#close"/></svg></button>
+    <div class="delivery" aria-hidden="true"></div>
+    <article class="paper">
+      <svg class="paper-mark" aria-hidden="true"><use href="#mail"/></svg>
+      <h2 id="heading">Анно, з днем народження!</h2>
+      <div id="paragraphs"></div>
+      <p id="signature"></p>
+    </article>
+  </dialog>
+
+  <dialog id="dessert" aria-labelledby="dessert-title">
+    <button class="close" aria-label="Закрити" autofocus><svg class="icon"><use href="#close"/></svg></button>
+    <div class="patisserie">
+      <h2 id="dessert-title" aria-live="polite">Загадай бажання!</h2>
+      <button id="treat" aria-label="Задмухати свічку">
+        <img src="assets/cake.png" width="1448" height="1086" alt="Святковий торт із вишнями">
+        <span class="candle" aria-hidden="true"><i class="flame"></i><i class="smoke"></i></span>
+      </button>
+      <button class="primary" id="blow">Задмухати свічку</button>
+    </div>
+  </dialog>
+  <canvas id="confetti" aria-hidden="true"></canvas>
+</body>
+</html>
